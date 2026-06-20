@@ -1,0 +1,22 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+import {Test} from "forge-std/Test.sol";
+import {Token} from "../src/Token.sol";
+
+contract MyTokenTest is Test {
+    function setUp() public {
+        token = new Token("Bhavesh", "BHA", 10000);
+    }
+
+    function testName() public {
+        assertEq(token.name(), "Bhavesh");
+        assertEq(token.symbol(), "BHA");
+    }
+
+    function testTotalSupply() public {
+        assertEq(token.totalSupply, 10000 * 10 ** 18;);
+    }
+
+    function testTransfer() public
+}
